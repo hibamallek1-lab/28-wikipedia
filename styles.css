@@ -1,0 +1,136 @@
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #f1f5f8;
+  color: #102a42;
+  line-height: 1.5;
+}
+
+h2 {
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1.25;
+  font-size: 2rem;
+}
+
+.section-title {
+  text-align: center;
+  padding: 4rem 1rem 1.5rem;
+}
+
+.form {
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  display: flex;
+  padding: 0 1rem;
+}
+
+.form-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-right: none;
+  border-radius: 0.25rem 0 0 0.25rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #102a42;
+}
+
+.form-input:focus {
+  outline: 1px solid #49a6e9;
+  border-color: #49a6e9;
+}
+
+.form-btn {
+  padding: 0.75rem 1.25rem;
+  background: #49a6e9;
+  color: #fff;
+  border: none;
+  border-radius: 0 0.25rem 0.25rem 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.3s linear;
+}
+
+.form-btn:hover {
+  background: #2d84c8;
+}
+
+.results {
+  max-width: 1170px;
+  margin: 0 auto 4rem;
+  padding: 0 1rem;
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.articles a {
+  display: block;
+  background: #fff;
+  color: #102a42;
+  text-decoration: none;
+  padding: 1.5rem;
+  border-radius: 0.25rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s linear, transform 0.3s linear;
+}
+
+.articles a:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.articles h4 {
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  color: #49a6e9;
+}
+
+.articles p {
+  color: #617d98;
+  font-size: 0.9rem;
+}
+
+.articles .searchmatch {
+  font-weight: 700;
+  color: #102a42;
+}
+
+.error {
+  text-align: center;
+  color: #617d98;
+  text-transform: capitalize;
+  font-weight: 500;
+  padding: 3rem 1rem;
+}
+
+.loading {
+  width: 6rem;
+  height: 6rem;
+  border: 5px solid #dbe7f0;
+  border-top-color: #49a6e9;
+  border-radius: 50%;
+  animation: spinner 1.5s linear infinite;
+  margin: 3rem auto;
+}
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
